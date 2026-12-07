@@ -15,7 +15,7 @@
     "src": "editor.deps.json"
   },
   "resources/css/app.css": {
-    "file": "assets/app-Dwvk6fpL.css",
+    "file": "assets/app-uM0AQwAQ.css",
     "name": "app",
     "names": [
       "app.css"
@@ -24,7 +24,7 @@
     "isEntry": true
   },
   "resources/css/editor.css": {
-    "file": "assets/editor-Q-sy8f_G.css",
+    "file": "assets/editor-BYw-CjEU.css",
     "name": "editor",
     "names": [
       "editor.css"

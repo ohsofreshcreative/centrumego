@@ -32,6 +32,12 @@ class Pricing extends Block
 			->addTab('Nagłówek', ['placement' => 'top'])
 			->addGroup('g_pricing', ['label' => ''])
 				->addText('header', ['label' => 'Nagłówek'])
+				->addWysiwyg('text', [
+					'label' => 'Treść',
+					'tabs' => 'all',
+					'toolbar' => 'full',
+					'media_upload' => true,
+				])
 			->endGroup()
 			->addTab('Warianty', ['placement' => 'top'])
 			->addRepeater('r_plans', [
